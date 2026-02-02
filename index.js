@@ -1,7 +1,8 @@
-require("dotenv").config();
-const cors = require("cors");
-const express = require("express");
-const jewelryRoutes = require("./src/routes/jewelry.route");
+import dotenv from "dotenv";
+dotenv.config(); 
+import cors from "cors";
+import express from "express";
+import jewelryRoutes from "./src/routes/jewelry.route";
 
 const app = express();
 

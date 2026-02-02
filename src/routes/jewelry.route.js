@@ -1,11 +1,5 @@
-const express = require("express");
+import { Router } from "express";
 
+const router = Router();
 
-
-const router = express.Router();
-
-
-
-
-
-module.exports = router;
+export default router;

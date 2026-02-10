@@ -1,4 +1,4 @@
-const { Pool } = require("pg");
+import { Pool } from "pg";
 
 const pool = new Pool({
   host: process.env.DB_HOST,
@@ -19,8 +19,8 @@ pool.on("error", (err) => {
   process.exit(1);
 });
 
-const query = (text, params = []) => {
+export const query = (text, params = []) => {
   return pool.query(text, params);
 };
 
-module.exports = { pool, query };
+
